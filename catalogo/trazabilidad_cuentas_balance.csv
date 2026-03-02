@@ -1,0 +1,464 @@
+Cuenta_hija,Nombre_cuenta_hija,Rubro_hijo_etl,Cuenta_padre_inmediata,Ruta_jerarquica,Conflicto_mapeo_etl,Total_opciones_mapeo_cuenta
+21300010,Rentas cobradas por anticipado,Anticipo de Rentas,TOTAL PASIVO,Anticipo de Rentas > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21300010,Rentas cobradas por anticipado,Anticipo de Rentas,TOTAL PASIVO A CORTO PLAZO,Anticipo de Rentas > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+11300100,Ingresos por recuperar,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11400010,Almacén de Materias Primas,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11400020,Almacén de Producción en proceso,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11400030,Almacén de Artículos Terminados,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11400040,Almacén de Mercancías,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11400050,Almacén de Refacciones,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11400060,Anticipos a cuenta de inventarios,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11500070,Inversiones en proceso,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11600010,Otros activos a corto plazo,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11700010,Estimación de cuentas de cobro dudoso,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11700020,Reserva para cuentas de cobro dudoso,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+12300010,Gastos de instalación,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+12300040,Crédito mercantil,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+12300100,Donativos por recibir,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+12400010,Amortización acumulada de gastos de instalación,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+12400040,Amortización acumulada de crédito mercantil,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+12500050,Otros activos a largo plazo,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+21200020,Préstamos de otras instituciones a corto plazo,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+21300020,Intereses cobrados por anticipado,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+21300030,Otros ingresos cobrados por anticipado,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+21400010,Otros pasivos a corto plazo,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+22100020,Préstamos de otras instituciones a largo plazo,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+22200010,Reserva para jubilaciones,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+22200020,Reserva para pasivos contingentes,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+22200030,Otros pasivos a largo plazo,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+31100020,Aportaciones para futuros aumentos de capital,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+31200020,Reserva de reinversión,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+31200030,Otras reservas,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+51200010,Gastos de venta,CLASIFICACIÓN PENDIENTE,(sin padre definido en segunda_configuracion_balance),CLASIFICACIÓN PENDIENTE,NO,1
+11100010,Caja 1,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100015,Caja chica 1,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100020,Caja 2,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100025,Caja chica 2,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100030,Caja 3,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100035,Caja chica 3,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100040,Caja 4,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100045,Caja chica 4,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100050,Caja 5,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100055,Caja chica 5,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100060,Caja 6,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100065,Caja chica 6,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100070,Caja 7,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100075,Caja chica 7,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100080,Caja 8,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100085,Caja chica 8,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100090,Caja 9,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100095,Caja chica 9,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100100,Caja 10,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100105,Caja chica 10,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100110,Caja 11,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100115,Caja chica 11,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100120,Caja 12,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100125,Caja chica 12,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100130,Caja 13,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100135,Caja chica 13,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100140,Caja 14,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100145,Caja chica 14,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100150,Caja 15,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100155,Caja chica 15,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100160,Caja 16,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100165,Caja chica 16,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100170,Caja 17,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100175,Caja chica 17,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100180,Caja 18,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100185,Caja chica 18,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100190,Caja 19,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100195,Caja chica 19,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100200,Caja 20,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11100205,Caja chica 20,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11110100,Tesorería,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200010,Bancos 1,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200010,Bancos 1 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200011,Bancos 1 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200015,Bancos 1 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200020,Bancos 2,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200020,Bancos 2 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200021,Bancos 2 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200025,Bancos 2 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200030,Bancos 3,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200030,Bancos 3 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200031,Bancos 3 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200035,Bancos 3 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200040,Bancos 4,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200040,Bancos 4 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200041,Bancos 4 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200045,Bancos 4 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200050,Bancos 5,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200050,Bancos 5 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200051,Bancos 5 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200055,Bancos 5 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200060,Bancos 6,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200060,Bancos 6 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200061,Bancos 6 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200065,Bancos 6 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200070,Bancos 7,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200070,Bancos 7 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200071,Bancos 7 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200075,Bancos 7 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200080,Bancos 8,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200080,Bancos 8 Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200081,Bancos 8 Transitoria Entrada,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200085,Bancos 8 Transitoria Salida,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200090,Bancos 9,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200100,Bancos 10,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200110,Bancos 11,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200120,Bancos 12,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200130,Bancos 13,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200140,Bancos 14,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200150,Bancos 15,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200160,Bancos 16,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200170,Bancos 17,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200180,Bancos 18,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200190,Bancos 19,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200200,Bancos 20,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200210,Bancos 21,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200220,Bancos 22,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200230,Bancos 23,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200240,Bancos 24,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200250,Bancos 25,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200260,Bancos 26,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200270,Bancos 27,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200280,Bancos 28,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200290,Bancos 29,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200300,Bancos 30,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200310,Bancos 31,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200320,Bancos 32,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200330,Bancos 33,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200340,Bancos 34,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200350,Bancos 35,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200360,Bancos 36,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200370,Bancos 37,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200380,Bancos 38,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200390,Bancos 39,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200400,Bancos 40,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200410,Bancos 41,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200420,Bancos 42,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200430,Bancos 43,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200440,Bancos 44,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200450,Bancos 45,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200460,Bancos 46,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200470,Bancos 47,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200480,Bancos 48,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200490,Bancos 49,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200500,Bancos 50,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200510,Bancos 51,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200520,Bancos 52,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200530,Bancos 53,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200540,Bancos 54,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200550,Bancos 55,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200560,Bancos 56,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200570,Bancos 57,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200580,Bancos 58,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200590,Bancos 59,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200600,Bancos 60,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200610,Bancos 61,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200620,Bancos 62,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200630,Bancos 63,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200640,Bancos 64,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200650,Bancos 65,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200660,Bancos 66,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200670,Bancos 67,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200680,Bancos 68,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200690,Bancos 69,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200700,Bancos 70,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200710,Bancos 71,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200720,Bancos 72,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200730,Bancos 73,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200740,Bancos 74,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200750,Bancos 75,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200760,Bancos 76,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200770,Bancos 77,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200780,Bancos 78,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200790,Bancos 79,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200800,Bancos 80,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200810,Bancos 81,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200820,Bancos 82,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200830,Bancos 83,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200840,Bancos 84,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200850,Bancos 85,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200860,Bancos 86,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200870,Bancos 87,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200880,Bancos 88,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200890,Bancos 89,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200900,Bancos 90,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200910,Bancos 91,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200920,Bancos 92,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200930,Bancos 93,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200940,Bancos 94,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200950,Bancos 95,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200960,Bancos 96,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200970,Bancos 97,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200980,Bancos 98,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11200990,Bancos 99,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210000,Inversiones,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210001,Bancos Solución 1,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210002,Bancos Solución 2,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210004,Bancos Solución 4,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210005,Bancos Solución 5,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210006,Bancos Solución 6,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210007,Bancos Solución 7,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210008,Bancos Solución 8,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210009,Bancos Solución 9,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11210010,Bancos Solución 10,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11220000,Inversiones a corto plazo,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11230000,Cetes,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",NO,1
+11300020,Inversiones y valores 2 - Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",SI,2
+11300030,Inversiones y valores 3 - Principal,"Caja, Bancos e Inversiones",TOTAL ACTIVO CIRCULANTE,"Caja, Bancos e Inversiones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO",SI,2
+31000100,Capital social suscrito,Capital Social,TOTAL CAPITAL,Capital Social > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31000150,Capital Social Variable,Capital Social,TOTAL CAPITAL,Capital Social > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31000200,Capital social no suscrito,Capital Social,TOTAL CAPITAL,Capital Social > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31000300,Partes sociales,Capital Social,TOTAL CAPITAL,Capital Social > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31100010,Capital social,Capital Social,TOTAL CAPITAL,Capital Social > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+12100020,Edificios,Construcciones,TOTAL ACTIVO FIJO,Construcciones > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+15100450,Ampliaciones y mejoras a inmuebles arrendados,Construcciones,TOTAL ACTIVO FIJO,Construcciones > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+17500050,Inmovilizado inmaterial en curso,Construcciones,TOTAL ACTIVO FIJO,Construcciones > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+51100010,Costo de ventas,Costo de Ventas,(sin padre definido en segunda_configuracion_balance),Costo de Ventas,NO,1
+21200010,Préstamos bancarios a corto plazo,Créditos Bancarios,TOTAL PASIVO,Créditos Bancarios > TOTAL PASIVO A LARGO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21200010,Préstamos bancarios a corto plazo,Créditos Bancarios,TOTAL PASIVO A LARGO PLAZO,Créditos Bancarios > TOTAL PASIVO A LARGO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100010,Préstamos bancarios a largo plazo,Créditos Bancarios,TOTAL PASIVO,Créditos Bancarios > TOTAL PASIVO A LARGO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100010,Préstamos bancarios a largo plazo,Créditos Bancarios,TOTAL PASIVO A LARGO PLAZO,Créditos Bancarios > TOTAL PASIVO A LARGO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+11300010,Clientes nacionales,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,SI,2
+11300020,Clientes Extranjeros,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,SI,2
+11300030,Cuentas por cobrar diversas,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,SI,2
+11300040,Anticipos a Proveedores,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300060,Anticipos a contratistas,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300070,Cuentas por Cobrar a contratistas,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300080,Deudores diversos,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300090,Funcionarios y empleados,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300120,Otros deudores,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300130,Documentos por cobrar,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11500080,Otras cuentas por cobrar a corto plazo,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12100100,Clientes nacionales,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12100150,Clientes SL,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12100200,Clientes extranjeros,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12100300,Otros Clientes,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500100,Deudores Diversos nacionales,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500300,Otros Deudores Diversos,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500400,Gastos por comprobar,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500500,Funcionarios y empleados,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500509,CI Funcionarios y empleados,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500800,Fondos bajo custodia por cobrar CP - recuperación,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12700100,Anticipo a proveedores,Cuentas por Cobrar,TOTAL ACTIVO CIRCULANTE,Cuentas por Cobrar > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+21100010,Proveedores Nacionales,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100010,Proveedores Nacionales,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100020,Proveedores Extranjeros,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100020,Proveedores Extranjeros,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100030,Acreedores diversos,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100030,Acreedores diversos,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100040,Anticipos de clientes,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100040,Anticipos de clientes,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100120,Dividendos por pagar,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100120,Dividendos por pagar,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100130,Documentos por pagar a corto plazo,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100130,Documentos por pagar a corto plazo,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21200030,Intereses por pagar a corto plazo,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21200030,Intereses por pagar a corto plazo,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100030,Documentos por pagar a largo plazo,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100030,Documentos por pagar a largo plazo,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100100,Proveedores nacionales,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100100,Proveedores nacionales,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100200,Proveedores extranjeros,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+22100200,Proveedores extranjeros,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100100,Sueldos por pagar,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100100,Sueldos por pagar,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100110,Sueldos por pagar,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100110,Sueldos por pagar,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100200,Fondo de ahorro por pagar,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100200,Fondo de ahorro por pagar,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100210,Caja de ahorro por pagar,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100210,Caja de ahorro por pagar,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100250,PTU por pagar,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100250,PTU por pagar,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100300,Otras obligaciones laborales a corto plazo,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100300,Otras obligaciones laborales a corto plazo,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100302,Provisión aguinaldo,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100302,Provisión aguinaldo,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100303,Provisión prima vacacional,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100303,Provisión prima vacacional,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100304,Provisión vales de despensa,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23100304,Provisión vales de despensa,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300100,Acreedores Diversos nacionales,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300100,Acreedores Diversos nacionales,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300150,Descuentos nómina,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300150,Descuentos nómina,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300160,Descuentos por créditos para vivienda,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300160,Descuentos por créditos para vivienda,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300200,Acreedores Diversos extranjeros,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300200,Acreedores Diversos extranjeros,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300250,Depósitos no identificados,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300250,Depósitos no identificados,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300300,Otros Acreedores Diversos,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23300300,Otros Acreedores Diversos,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23400200,Fondos bajo custodia por pagar - devolución,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+23400200,Fondos bajo custodia por pagar - devolución,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+27100100,Anticipos de clientes nacionales,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+27100100,Anticipos de clientes nacionales,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+27100120,Anticipos de clientes SL,Cuentas por Pagar,TOTAL PASIVO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+27100120,Anticipos de clientes SL,Cuentas por Pagar,TOTAL PASIVO A CORTO PLAZO,Cuentas por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+17200100,Depósitos en garantía a corto plazo,Depositos en garantia,TOTAL OTROS ACTIVOS,Depositos en garantia > TOTAL OTROS ACTIVOS > TOTAL ACTIVO,NO,1
+12200010,Depreciación acumulada de edificios,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12200020,Depreciación acumulada de mobiliario y equipo,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12200030,Depreciación acumulada de equipo de cómputo,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12200040,Depreciación acumulada de equipo de transporte,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12200050,Depreciación acumulada de equipo de reparto,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12200060,Depreciación acumulada de maquinaria y equipo,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12400020,Amortización acumulada de patentes y marcas,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12400030,Amortización acumulada de derechos de autor,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+15200450,Amortn. acum. ampliaciones y mejoras a inmuebles,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+15200600,Depreciación acumulada mobiliario y equipo oficina,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+15200700,Depn acum epo cómputo,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+15200800,Depreciación acumulada de equipo transporte,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+15200900,Depreciación acumulada de mobiliario y equipo,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+17550100,Amort acum Activos intangibles,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+17550199,CI Amort acum Activos intangibles,Depreciacion Acumulada,TOTAL ACTIVO FIJO,Depreciacion Acumulada > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+17200200,Depósitos en garantía a largo plazo,Depósitos en Garantia,TOTAL PASIVO,Depósitos en Garantia > TOTAL PASIVO A LARGO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+17200200,Depósitos en garantía a largo plazo,Depósitos en Garantia,TOTAL PASIVO A LARGO PLAZO,Depósitos en Garantia > TOTAL PASIVO A LARGO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+25100100,Fondo de pensiones,Impuestos Diferidos_,TOTAL PASIVO,Impuestos Diferidos_ > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+25100100,Fondo de pensiones,Impuestos Diferidos_,TOTAL PASIVO A CORTO PLAZO,Impuestos Diferidos_ > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+25100200,Reserva por antigüedad,Impuestos Diferidos_,TOTAL PASIVO,Impuestos Diferidos_ > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+25100200,Reserva por antigüedad,Impuestos Diferidos_,TOTAL PASIVO A CORTO PLAZO,Impuestos Diferidos_ > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+11300050,Anticipos de Impuestos,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11300110,IVA pendiente de acreditar,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11500010,IVA acreditable pagado,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11500020,IVA acreditable no pagado,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+11500030,Pagos provisionales,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800100,Impuesto sobre la renta anticipado,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800150,Impuesto a los Depósitos en Efectivo,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800200,IVA acreditable,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800205,IVA efectivamente pagado,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800300,IVA acreditable no pagado,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800400,IVA acreditable a favor,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12800600,Impuestos por recuperar,Impuestos a Favor,TOTAL ACTIVO CIRCULANTE,Impuestos a Favor > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+21100050,IVA trasladado cobrado,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100050,IVA trasladado cobrado,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100060,IVA trasladado no cobrado,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100060,IVA trasladado no cobrado,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100070,ISR retenido,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100070,ISR retenido,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100080,Retenciones de IVA,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100080,Retenciones de IVA,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100090,Otras retenciones,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100090,Otras retenciones,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100100,Impuestos por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100100,Impuestos por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100110,Cuotas de seguridad social por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+21100110,Cuotas de seguridad social por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100100,Impuesto sobre la renta de la sociedad por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100100,Impuesto sobre la renta de la sociedad por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100120,IETU por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100120,IETU por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100200,IVA trasladado,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100200,IVA trasladado,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100205,IVA efectivamente cobrado,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100205,IVA efectivamente cobrado,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100300,IVA por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100300,IVA por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100400,Impuestos locales sobre nómina por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100400,Impuestos locales sobre nómina por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100500,Aportaciones para el retiro,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100500,Aportaciones para el retiro,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100600,Aportaciones para vivienda,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100600,Aportaciones para vivienda,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100700,Otros impuestos por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24100700,Otros impuestos por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200100,ISR retenido a empleados,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200100,ISR retenido a empleados,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200105,Subsidio al empleo,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200105,Subsidio al empleo,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200200,ISR retenido por honorarios,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200200,ISR retenido por honorarios,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200205,ISR retenido por arrendamiento,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200205,ISR retenido por arrendamiento,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200207,ISR retenido asimilados,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200207,ISR retenido asimilados,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200214,ISR retenido 1.25% RESICO,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200214,ISR retenido 1.25% RESICO,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200215,ISR retenido a extranjeros,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200215,ISR retenido a extranjeros,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200300,IVA retenido por honorarios,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200300,IVA retenido por honorarios,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200305,IVA retenido por arrendamiento,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200305,IVA retenido por arrendamiento,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200400,IVA retenido a fletes,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200400,IVA retenido a fletes,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200500,Cuotas de seguridad social por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200500,Cuotas de seguridad social por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200502,Cuotas de cesantía y vejez por pagar,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200502,Cuotas de cesantía y vejez por pagar,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200600,Otras retenciones,Impuestos por Pagar,TOTAL PASIVO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+24200600,Otras retenciones,Impuestos por Pagar,TOTAL PASIVO A CORTO PLAZO,Impuestos por Pagar > TOTAL PASIVO A CORTO PLAZO > TOTAL PASIVO > TOTAL DE PASIVO Y CAPITAL,NO,1
+41100010,Ventas nacionales,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41100020,Ventas al extranjero,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41100030,Devoluciones sobre ventas,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41100040,Descuentos sobre ventas,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41100900,Ingresos por servicios profesionales,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41102200,Ingresos por renta de inmuebles,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41103200,Cobro de servicios,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41200100,Ventas,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+41200500,Devoluciones en ventas,Ingresos por Actividad,(sin padre definido en segunda_configuracion_balance),Ingresos por Actividad,NO,1
+11300010,Inversiones y valores 1 - Principal,Inversiones en Acciones,TOTAL ACTIVO CIRCULANTE,Inversiones en Acciones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,SI,2
+12500010,Inversiones en subsidiarias,Inversiones en Acciones,TOTAL ACTIVO CIRCULANTE,Inversiones en Acciones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500020,Inversiones en asociadas,Inversiones en Acciones,TOTAL ACTIVO CIRCULANTE,Inversiones en Acciones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12500030,Inversiones en otras empresas,Inversiones en Acciones,TOTAL ACTIVO CIRCULANTE,Inversiones en Acciones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+14200100,Participación en sociedades - del Grupo,Inversiones en Acciones,TOTAL ACTIVO CIRCULANTE,Inversiones en Acciones > TOTAL ACTIVO CIRCULANTE > TOTAL ACTIVO,NO,1
+12100030,Instalaciones y equipo,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12100040,Mobiliario y equipo,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12100050,Equipo de cómputo,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12100060,Equipo de transporte,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12100070,Equipo de reparto,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12100080,Maquinaria y equipo,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12300020,Patentes y marcas,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+12300030,Derechos de autor,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+15100600,Mobiliario y equipo oficina,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+15100700,Equipo de cómputo,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+15100800,Equipo de transporte,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+15100900,Mobiliario y equipo,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+17500100,Activos intangibles,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+17500199,CI Activos intangibles,"Mobiliario,Maquinaria y Equipo",TOTAL ACTIVO FIJO,"Mobiliario,Maquinaria y Equipo > TOTAL ACTIVO FIJO > TOTAL ACTIVO",NO,1
+51010100,Sueldos directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050100,Percepciones extraordinarias directas,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050200,Prestaciones de personal directo,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050300,Fondo de ahorro directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050400,Seguros al personal directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050600,Otras prestaciones directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050700,Aguinaldo directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050800,Prima vacacional directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51050900,Previsión social directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51051100,Cuotas de seguridad social directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51051200,Aportaciones para vivienda directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51051300,Aportaciones para el retiro directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51051400,Impuestos sobre nómina directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51051500,Otros salariales directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51058400,Liquidaciones directas,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51100100,Honorarios directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51100150,Honorarios asimilables a sueldos directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51100500,Honorarios sociedades profesionales directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+51100510,Servicios profesionales directos,Otros Costos y Gastos de Operación,(sin padre definido en segunda_configuracion_balance),Otros Costos y Gastos de Operación,NO,1
+41109000,Otros ingresos operativos,Otros Ingresos,(sin padre definido en segunda_configuracion_balance),Otros Ingresos,NO,1
+41200010,Otros ingresos,Otros Ingresos,(sin padre definido en segunda_configuracion_balance),Otros Ingresos,NO,1
+41200030,Ganancia por venta de activo fijo,Otros Ingresos,(sin padre definido en segunda_configuracion_balance),Otros Ingresos,NO,1
+41200040,Subsidios y donaciones recibidas,Otros Ingresos,(sin padre definido en segunda_configuracion_balance),Otros Ingresos,NO,1
+42200100,Otros ingresos,Otros Ingresos,(sin padre definido en segunda_configuracion_balance),Otros Ingresos,NO,1
+42200200,Utilidad en ventas de activo,Otros Ingresos,(sin padre definido en segunda_configuracion_balance),Otros Ingresos,NO,1
+41200020,Productos financieros,Otros Ingresos_,(sin padre definido en segunda_configuracion_balance),Otros Ingresos_,NO,1
+42100100,Intereses ganados en inversiones financieras,Otros Ingresos_,(sin padre definido en segunda_configuracion_balance),Otros Ingresos_,NO,1
+42100501,Utilidad cambiaria de Disponible,Otros Ingresos_,(sin padre definido en segunda_configuracion_balance),Otros Ingresos_,NO,1
+42100502,Utilidad cambiaria de Deudores,Otros Ingresos_,(sin padre definido en segunda_configuracion_balance),Otros Ingresos_,NO,1
+42100505,Utilidad cambiaria de Obligaciones financieras,Otros Ingresos_,(sin padre definido en segunda_configuracion_balance),Otros Ingresos_,NO,1
+42100506,Utilidad cambiaria de Proveedores,Otros Ingresos_,(sin padre definido en segunda_configuracion_balance),Otros Ingresos_,NO,1
+11500050,Rentas pagadas por anticipado,Pagos Anticipados,TOTAL OTROS ACTIVOS,Pagos Anticipados > TOTAL OTROS ACTIVOS > TOTAL ACTIVO,NO,1
+11500060,Intereses pagados por anticipado,Pagos Anticipados,TOTAL OTROS ACTIVOS,Pagos Anticipados > TOTAL OTROS ACTIVOS > TOTAL ACTIVO,NO,1
+31200010,Reserva legal,Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31300010,Utilidades acumuladas,Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31300020,Pérdidas acumuladas,Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+31400010,Resultado del ejercicio,Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+34000100,Resultado del ejercicio (automática),Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+35000100,Resultado de ejercicios anteriores (manual),Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+37000410,Actualización resultados anteriores por arrastre,Resultado de Ejercicios Anteriores,TOTAL CAPITAL,Resultado de Ejercicios Anteriores > TOTAL CAPITAL > TOTAL DE PASIVO Y CAPITAL,NO,1
+11500040,Seguros y fianzas,Seguros,(sin padre definido en segunda_configuracion_balance),Seguros,NO,1
+12100010,Terrenos,Terrenos,TOTAL ACTIVO FIJO,Terrenos > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
+12500040,Inversiones en bienes raíces,Terrenos,TOTAL ACTIVO FIJO,Terrenos > TOTAL ACTIVO FIJO > TOTAL ACTIVO,NO,1
